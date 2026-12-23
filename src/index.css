@@ -63,6 +63,19 @@
   --spacing-3xl: 64px;
   --spacing-section: 88px;
 
+  /* Restore standard container max-width scale (prevents Tailwind v4 from mapping max-w-* to --spacing-*) */
+  --max-width-xs: 20rem;
+  --max-width-sm: 24rem;
+  --max-width-md: 28rem;
+  --max-width-lg: 32rem;
+  --max-width-xl: 36rem;
+  --max-width-2xl: 42rem;
+  --max-width-3xl: 48rem;
+  --max-width-4xl: 56rem;
+  --max-width-5xl: 64rem;
+  --max-width-6xl: 72rem;
+  --max-width-7xl: 80rem;
+
   /* Radius tokens */
   --radius-none: 0px;
   --radius-sm: 4px;
