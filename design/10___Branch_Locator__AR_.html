@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10 — محدد مواقع الوكالات | بنك الفلاحة والتنمية الريفية (BADR)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="72ac7bb8c517b79a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'royal-green': '#006B45',
+        'on-royal-green': '#FFFFFF',
+        'wheat-yellow': '#DCCB65',
+        'on-wheat-yellow': '#201C00',
+        'warm-ivory': '#F2EBDD',
+        'on-warm-ivory': '#343A40',
+        'charcoal': '#343A40',
+        'banking-blue': '#174A78',
+        'on-banking-blue': '#FFFFFF',
+        'primary': '#006B45',
+        'on-primary': '#FFFFFF',
+        'primary-dark': '#003822',
+        'on-primary-dark': '#FFFFFF',
+        'primary-container': '#E8F4EA',
+        'on-primary-container': '#002112',
+        'secondary': '#DCCB65',
+        'on-secondary': '#201C00',
+        'secondary-container': '#FFF2AD',
+        'on-secondary-container': '#201C00',
+        'tertiary': '#174A78',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#EAF1FF',
+        'on-tertiary-container': '#001D36',
+        'surface': '#FFFFFF',
+        'on-surface': '#343A40',
+        'surface-ivory': '#F2EBDD',
+        'on-surface-ivory': '#343A40',
+        'surface-tint': '#F4FFF5',
+        'on-surface-tint': '#002112',
+        'surface-container': '#E8F4EA',
+        'on-surface-container': '#141E18',
+        'surface-neutral': '#F8F9FA',
+        'on-surface-neutral': '#343A40',
+        'on-surface-muted': '#595F65',
+        'outline': '#C1C7CE',
+        'outline-variant': '#DAE5DB',
+        'success': '#006B45',
+        'on-success': '#FFFFFF',
+        'warning': '#6B5F00',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-xl': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-xl-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'latin-display': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'latin-display-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'latin-headline': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'latin-body': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes badrReveal { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .badr-reveal { animation: badrReveal 320ms cubic-bezier(0.2, 0, 0, 1) both; }
+    @media (prefers-reduced-motion: reduce) { .badr-reveal { animation: none; } }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen antialiased">
+
+  <!-- Institutional Utility Bar -->
+  <div class="bg-primary-dark text-on-primary-dark border-b border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-lg py-sm flex items-center justify-between gap-md">
+      <div class="flex items-center gap-md">
+        <span class="font-label text-label-sm text-wheat-yellow" data-design-text-token="label-sm">مؤسسة مصرفية جزائرية منذ 1982</span>
+        <span class="font-label text-label-sm text-on-primary-dark opacity-80" data-design-text-token="label-sm">• بيانات وكالات تجريبية لأغراض العرض</span>
+      </div>
+      <div class="flex items-center gap-lg">
+        <a href="#branches" class="inline-flex items-center gap-xs font-label text-label-sm text-wheat-yellow">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+          <span data-design-text-token="label-sm">شبكة الوكالات</span>
+        </a>
+        <a href="#contact" class="font-label text-label-sm text-on-primary-dark hover:text-wheat-yellow transition-colors duration-state-change" data-design-text-token="label-sm">اتصل بنا</a>
+        <div class="flex items-center gap-xs border-s border-outline ps-md" role="group" aria-label="اختيار اللغة">
+          <button type="button" class="px-sm py-xs rounded-sm bg-wheat-yellow text-on-wheat-yellow font-label text-label-sm" data-design-text-token="label-sm">العربية</button>
+          <button type="button" class="px-sm py-xs rounded-sm text-on-primary-dark hover:text-wheat-yellow font-label text-label-sm" data-design-text-token="label-sm">FR</button>
+          <button type="button" class="px-sm py-xs rounded-sm text-on-primary-dark hover:text-wheat-yellow font-label text-label-sm" data-design-text-token="label-sm">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Institutional Header -->
+  <header class="bg-surface border-b border-outline-variant sticky top-0 z-30">
+    <div class="max-w-[1280px] mx-auto px-lg py-md flex items-center justify-between gap-lg">
+      <a href="#top" class="flex items-center gap-md shrink-0">
+        <svg width="44" height="44" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="44" cy="44" r="40" stroke="#006B45" stroke-width="2.5"></circle>
+          <path d="M22 62C15 51 15 36 22 25M66 62C73 51 73 36 66 25" stroke="#DCCB65" stroke-width="3" stroke-linecap="round"></path>
+          <circle cx="44" cy="20" r="3.5" fill="#006B45"></circle>
+          <path d="M44 27C37 27 33 32 33 38C33 43 37 47 44 47C51 47 55 43 55 38C55 32 51 27 44 27ZM44 39.5C42 39.5 40.5 38 40.5 36C40.5 34 42 32.5 44 32.5C46 32.5 47.5 34 47.5 36C47.5 38 46 39.5 44 39.5Z" fill="#006B45"></path>
+          <path d="M31 48C31 57 37 64 44 64C51 64 57 57 57 48M44 47V64" stroke="#006B45" stroke-width="4" stroke-linecap="round"></path>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-title text-title-md text-primary" data-design-text-token="title-md">بنك الفلاحة والتنمية الريفية</span>
+          <span class="font-mono text-mono-md text-on-surface-muted" data-design-text-token="mono-md">BADR</span>
+        </div>
+      </a>
+
+      <nav aria-label="التنقل الرئيسي" class="hidden lg:flex items-center gap-lg">
+        <a href="#home" class="font-label text-label-lg text-on-surface hover:text-primary pb-xs transition-colors duration-state-change" data-design-text-token="label-lg">الرئيسية</a>
+        <a href="#about" class="font-label text-label-lg text-on-surface hover:text-primary pb-xs transition-colors duration-state-change" data-design-text-token="label-lg">عن البنك</a>
+        <a href="#individuals" class="font-label text-label-lg text-on-surface hover:text-primary pb-xs transition-colors duration-state-change" data-design-text-token="label-lg">الأفراد</a>
+        <a href="#agriculture" class="font-label text-label-lg text-on-surface hover:text-primary pb-xs transition-colors duration-state-change" data-design-text-token="label-lg">الفلاحة</a>
+        <a href="#businesses" class="font-label text-label-lg text-on-surface hover:text-primary pb-xs transition-colors duration-state-change" data-design-text-token="label-lg">المؤسسات</a>
+        <a href="#cards" class="font-label text-label-lg text-on-surface hover:text-primary pb-xs transition-colors duration-state-change" data-design-text-token="label-lg">البطاقات</a>
+        <a href="#news" class="font-label text-label-lg text-on-surface hover:text-primary pb-xs transition-colors duration-state-change" data-design-text-token="label-lg">الأخبار</a>
+      </nav>
+
+      <div class="flex items-center gap-sm shrink-0">
+        <a href="#digital-portal" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-sm px-md py-sm min-h-[44px] rounded bg-banking-blue text-on-banking-blue hover:bg-primary-dark transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">الخدمات الرقمية</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="bg-surface-ivory border-b border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-lg py-xl flex flex-col md:flex-row md:items-end justify-between gap-lg badr-reveal">
+        <div class="flex flex-col gap-xs">
+          <span class="font-label text-label-md text-primary" data-design-text-token="label-md">الشبكة التجارية (بيانات عرض تجريبية)</span>
+          <h1 class="font-display text-headline-xl text-on-surface-ivory" data-design-text-token="headline-xl">محدد مواقع الوكالات والمديريات الجهوية</h1>
+        </div>
+        <div class="flex flex-wrap items-center gap-sm">
+          <select id="wilaya-filter" aria-label="اختر الولاية" class="px-md py-sm min-h-[44px] rounded border border-outline bg-surface text-on-surface text-body-md">
+            <option value="all">كل الولايات (عرض تجريبي)</option>
+            <option value="16">16 — الجزائر العاصمة</option>
+            <option value="19">19 — سطيف</option>
+            <option value="31">31 — وهران</option>
+            <option value="07">07 — بسكرة</option>
+          </select>
+          <input type="search" id="branch-search" placeholder="ابحث بالمدينة أو الرمز..." class="px-md py-sm min-h-[44px] rounded border border-outline bg-surface text-on-surface placeholder:text-on-surface-muted text-body-md">
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-[1280px] mx-auto px-lg py-xl grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+      <!-- Branch List (5 cols) -->
+      <div class="lg:col-span-5 flex flex-col gap-md" id="branch-list">
+        <article class="branch-item p-lg bg-surface-tint border border-primary rounded-md flex flex-col gap-sm" data-wilaya="16">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">AG-0104 • ولاية 16</span>
+            <span class="px-sm py-xs rounded-sm bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">مفتوحة (تجريبي)</span>
+          </div>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">وكالة الجزائر الوسطى — عميروش (بيانات تجريبية)</h2>
+          <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">12 شارع العقيد عميروش، الجزائر الوسطى</p>
+          <div class="pt-xs border-t border-outline-variant flex items-center justify-between text-label-sm text-on-surface-muted">
+            <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">021 00 00 01 (تجريبي)</span>
+            <span data-design-text-token="label-sm">الأحد–الخميس 08:30–16:00</span>
+          </div>
+        </article>
+
+        <article class="branch-item p-lg bg-surface border border-outline-variant rounded-md flex flex-col gap-sm hover:border-primary transition-colors duration-state-change" data-wilaya="19">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">AG-1902 • ولاية 19</span>
+            <span class="px-sm py-xs rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">قطب فلاحي</span>
+          </div>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">وكالة سطيف الرئيسية (بيانات تجريبية)</h2>
+          <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">شارع الاستقلال، وسط مدينة سطيف</p>
+          <div class="pt-xs border-t border-outline-variant flex items-center justify-between text-label-sm text-on-surface-muted">
+            <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">036 00 00 02 (تجريبي)</span>
+            <span data-design-text-token="label-sm">الأحد–الخميس 08:30–16:00</span>
+          </div>
+        </article>
+
+        <article class="branch-item p-lg bg-surface border border-outline-variant rounded-md flex flex-col gap-sm hover:border-primary transition-colors duration-state-change" data-wilaya="07">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">AG-0701 • ولاية 07</span>
+            <span class="px-sm py-xs rounded-sm bg-primary-container text-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">قطب فلاحي</span>
+          </div>
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">وكالة بسكرة الفلاحية (بيانات تجريبية)</h2>
+          <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">حي النصر، بسكرة</p>
+          <div class="pt-xs border-t border-outline-variant flex items-center justify-between text-label-sm text-on-surface-muted">
+            <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">033 00 00 03 (تجريبي)</span>
+            <span data-design-text-token="label-sm">الأحد–الخميس 08:00–15:30</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Clean Architectural Map Area (7 cols) -->
+      <div class="lg:col-span-7 bg-surface-neutral border border-outline-variant rounded-md p-xl flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">خريطة التغطية الجهوية (نموذج تفاعلي تجريبي)</span>
+          <span class="font-mono text-mono-md text-primary" data-design-text-token="mono-md">58 WILAYAS</span>
+        </div>
+        <div class="bg-surface border border-outline-variant rounded p-lg flex items-center justify-center min-h-[380px]">
+          <svg viewBox="0 0 600 360" class="w-full max-w-[540px] h-auto" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="خريطة تخطيطية لتوزيع وكالات BADR">
+            <rect width="600" height="360" fill="#F8F9FA"></rect>
+            <path d="M90 80 L280 55 L460 70 L510 140 L470 250 L360 320 L210 300 L120 220 Z" fill="#F2EBDD" stroke="#006B45" stroke-width="2"></path>
+            <!-- Regional Grid Lines -->
+            <path d="M120 140 H490 M150 220 H460 M280 60 V310" stroke="#DAE5DB" stroke-width="1" stroke-dasharray="4 4"></path>
+            <!-- Algiers Pin -->
+            <circle cx="290" cy="72" r="8" fill="#006B45"></circle>
+            <text x="290" y="54" text-anchor="middle" fill="#006B45" font-size="12" font-weight="700">الجزائر (16)</text>
+            <!-- Setif Pin -->
+            <circle cx="375" cy="86" r="7" fill="#174A78"></circle>
+            <text x="375" y="108" text-anchor="middle" fill="#174A78" font-size="12" font-weight="600">سطيف (19)</text>
+            <!-- Oran Pin -->
+            <circle cx="155" cy="95" r="7" fill="#174A78"></circle>
+            <text x="155" y="116" text-anchor="middle" fill="#174A78" font-size="12" font-weight="600">وهران (31)</text>
+            <!-- Biskra Pin -->
+            <circle cx="365" cy="145" r="7" fill="#006B45"></circle>
+            <text x="365" y="166" text-anchor="middle" fill="#006B45" font-size="12" font-weight="600">بسكرة (07)</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Institutional Footer -->
+  <footer class="bg-primary-dark text-on-primary-dark border-t border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-lg py-2xl grid grid-cols-1 md:grid-cols-4 gap-xl">
+      <div class="flex flex-col gap-sm">
+        <span class="font-title text-title-lg text-wheat-yellow" data-design-text-token="title-lg">بنك الفلاحة والتنمية الريفية</span>
+        <p class="font-body text-body-md text-on-primary-dark opacity-85" data-design-text-token="body-md">مؤسسة مالية جزائرية عمومية تواكب التنمية الفلاحية والاقتصاد الوطني منذ سنة 1982.</p>
+      </div>
+      <div class="flex flex-col gap-sm">
+        <span class="font-label text-label-lg text-wheat-yellow" data-design-text-token="label-lg">الخدمات المصرفية</span>
+        <a href="#individuals" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">الأفراد والعائلات</a>
+        <a href="#agriculture" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">الفلاحة والتنمية الريفية</a>
+        <a href="#businesses" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">المؤسسات والمهنيون</a>
+        <a href="#cards" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">البطاقات البنكية</a>
+      </div>
+      <div class="flex flex-col gap-sm">
+        <span class="font-label text-label-lg text-wheat-yellow" data-design-text-token="label-lg">المؤسسة والإعلام</span>
+        <a href="#about" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">عن البنك والحوكمة</a>
+        <a href="#news" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">الأخبار والبيانات</a>
+        <a href="#publications" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">التقارير والمنشورات</a>
+        <a href="#careers" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">التوظيف</a>
+      </div>
+      <div class="flex flex-col gap-sm">
+        <span class="font-label text-label-lg text-wheat-yellow" data-design-text-token="label-lg">التواصل والولوج الآمن</span>
+        <a href="#branches" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">محدد مواقع الوكالات</a>
+        <a href="#contact" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">اتصل بنا</a>
+        <a href="#digital-portal" class="font-body text-body-md text-on-primary-dark opacity-85 hover:opacity-100" data-design-text-token="body-md">بوابة الخدمات الرقمية</a>
+      </div>
+    </div>
+    <div class="border-t border-on-primary/15">
+      <div class="max-w-[1280px] mx-auto px-lg py-md flex flex-col sm:flex-row items-center justify-between gap-sm">
+        <span class="font-label text-label-sm text-on-primary-dark opacity-80" data-design-text-token="label-sm">© 2026 بنك الفلاحة والتنمية الريفية (BADR) — نموذج تصميمي وبيانات عرض تجريبية.</span>
+        <span class="font-mono text-mono-md text-wheat-yellow" data-design-text-token="mono-md">SWIFT: BADR DZA L • DEMO</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const wilayaFilter = document.getElementById('wilaya-filter');
+    const branchSearch = document.getElementById('branch-search');
+    function filterBranches() {
+      const w = wilayaFilter.value;
+      const q = branchSearch.value.trim();
+      document.querySelectorAll('.branch-item').forEach((item) => {
+        const matchW = w === 'all' || item.dataset.wilaya === w;
+        const matchQ = !q || item.textContent.includes(q);
+        item.hidden = !(matchW && matchQ);
+      });
+    }
+    wilayaFilter.addEventListener('change', filterBranches);
+    branchSearch.addEventListener('input', filterBranches);
+  </script>
+
+
+</body></html>

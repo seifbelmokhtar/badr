@@ -1,0 +1,6 @@
+{
+  "name": "بنك الفلاحة والتنمية الريفية (BADR)",
+  "description": "البوابة المؤسساتية ولوحة إدارة المحتوى لبنك الفلاحة والتنمية الريفية (BADR) — نموذج تصميمي تفاعلي باللغة العربية (RTL) مع دعم الفرنسية والإنجليزية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
